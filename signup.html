@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Sign Up - AutoShield</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(to right, #00c6ff, #0072ff);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+
+        .signup-container {
+            background-color: white;
+            padding: 30px 40px;
+            border-radius: 15px;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+            width: 350px;
+            text-align: center;
+        }
+
+        h2 {
+            margin-bottom: 25px;
+            color: #0070ba;
+        }
+
+        input[type="text"], 
+        input[type="email"], 
+        input[type="tel"], 
+        input[type="password"] {
+            width: 100%;
+            padding: 12px;
+            margin: 8px 0 16px 0;
+            border: 1px solid #ccc;
+            border-radius: 8px;
+            box-sizing: border-box;
+        }
+
+        button {
+            width: 100%;
+            padding: 12px;
+            background-color: #0070ba;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #005fa3;
+        }
+
+        .footer {
+            text-align: center;
+            margin-top: 20px;
+            font-size: 12px;
+            color: #555;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="signup-container">
+        <h2>Sign Up for Coverage</h2>
+
+        <form>
+            <input type="text" name="fullname" placeholder="Full Name" required>
+            <input type="email" name="email" placeholder="Email Address" required>
+            <input type="tel" name="phone" placeholder="Phone Number" required>
+            <input type="text" name="car" placeholder="Car Model & Year" required>
+            <button type="submit">Submit</button>
+        </form>
+
+        <div class="footer">
+            © 2026 AutoShield Protection
+        </div>
+    </div>
+
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AutoShield Protection - Sign Up</title>
+<style>
+body { font-family: Arial; margin:0; background:#f0f4f8; color:#333; }
+header { background:#1a73e8; color:white; padding:20px; text-align:center; }
+nav { background:#0f5bb5; display:flex; justify-content:center; gap:20px; }
+nav a { color:white; text-decoration:none; padding:14px 20px; }
+nav a:hover { background:#0a3d80; border-radius:4px; }
+section { padding:60px 20px; text-align:center; }
+input, select, button { padding:12px; margin:10px 0; width:250px; border-radius:5px; border:1px solid #ccc; }
+button { background:#1a73e8; color:white; border:none; cursor:pointer; }
+button:hover { background:#0a58a5; }
+.paypal-button { background:#ffc439; border:none; color:#111; font-weight:bold; cursor:pointer; padding:15px 25px; border-radius:5px; margin-top:10px; }
+footer { background:#222; color:white; text-align:center; padding:20px; }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Sign Up for AutoShield Protection</h1>
+</header>
+
+<nav>
+  <a href="index.html">Home</a>
+  <a href="plans.html">Plans</a>
+  <a href="claims.html">Claims</a>
+  <a href="contact.html">Contact</a>
+  <a href="signup.html">Sign Up</a>
+</nav>
+
+<section>
+  <h2>Create Your Account</h2>
+  <form id="signupForm">
+    <input type="text" id="name" name="fullname" placeholder="Full Name" required><br>
+    <input type="email" id="email" name="email" placeholder="Email" required><br>
+    <select id="plan" name="plan">
+      <option value="standard">$30 / Month - Accident Coverage</option>
+      <option value="premium">$50 / Month - Full Coverage</option>
+    </select><br>
+    <button type="submit">Sign Up</button>
+  </form>
+
+  <!-- PayPal button always visible for local testing -->
+  <button class="paypal-button" id="paypalBtn" onclick="window.location.href='https://paypal.me/CarCompany747';">
+    Pay Now with PayPal
+  </button>
+</section>
+
+<footer>
+  &copy; 2026 AutoShield Protection
+</footer>
+
+<script>
+// Keep normal behavior for real use
+document.getElementById('signupForm').addEventListener('submit', function(e){
+  e.preventDefault();
+  const name = document.getElementById('name').value.trim();
+  const email = document.getElementById('email').value.trim();
+
+  if(name && email){
+    alert('Thank you for signing up! Click the PayPal button to complete payment.');
+    // PayPal button is already visible for testing
+  } else {
+    alert('Please fill out your name and email correctly.');
+  }
+});
+</script>
+
+</body>
+</html>
